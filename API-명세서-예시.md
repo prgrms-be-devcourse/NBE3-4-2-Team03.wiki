@@ -5,9 +5,8 @@ PATH
 
 [](#path)
 
-`PUT : /api/dogs/detail/:dogId/status`
+`PUT : /api/`
 
-dogId = 해당 강아지의 _id
 
 Request Header
 --------------
@@ -15,7 +14,7 @@ Request Header
 [](#request-header)
 
     Content-Type: application/json
-    x-auth-token : 로그인 시 받는 jwt token (Ex:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiNjExMGNjMmFjNTBjZmY2YzdjOGIxZTZlIn0sImlhdCI6MTYyODU2NjQxMiwiZXhwIjoxNjI4NjAyNDEyfQ.SWMPObKmGjQcQOUgvHF1HNupO2OovuOHsCXz7O0HZck)
+    
     
 
 Request Params
@@ -34,7 +33,7 @@ Request Body
 
 | Key | Example | Description | Default |
 | --- | --- | --- | --- |
-| **status** : _String(Required)_ | `waiting` | `waiting` or `done` 게시물의 상태. `waiting` = 봉사자를 기다리는 중. `done` = 봉사자 모집 완료 | None |
+| None | None | None | None |
 
 Response
 --------
@@ -55,13 +54,6 @@ Response
         "phoneNumber": [
             "01012345678"
         ],
-        "instagram": [
-            "instagram~"
-        ],
-        "twitter": [
-            "twitter~"
-        ],
-        "facebook": [],
         "photos": [
             "https://takeus-test-bucket-01.s3.ap-northeast-2.amazonaws.com/image/dogs/2.jpg"
         ],
@@ -69,17 +61,7 @@ Response
         "user": "6110cc2ac50cff6c7c8b1e6e",
         "endingCountry": "캐나다",
         "endingAirport": "벤쿠버 국제공항 ",
-        "name": "붕어 ",
-        "gender": "Male",
-        "age": "3",
-        "weight": 10.1,
-        "neutralization": true,
-        "health": "접종 완료.",
-        "isInstitution": true,
-        "institutionName": "웰컴독 코리아",
-        "detail": "오늘 함께하게된 강아지를 소개합니다.",
-        "registerDate": "2021-08-10T06:17:00.473Z",
-        "__v": 0
+        
     }
 }
 ```
