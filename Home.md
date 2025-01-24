@@ -63,39 +63,44 @@
     * [견적 요청 전송]()
     * [견적 댓글 작성]()
 
-    
 
 * **PUT**
     
     * [견적 수정]()
     * [견적 댓글 수정]()
     
-    
+
+* **DELETE**
+
+    * [견적 삭제]()
+    * [견적 댓글 삭제]()
+
 
 * * *
 
-### Users
+### Admin
 
-[](#users)
-
-* **GET**
-    
-    * [회원들 정보 가져오기 (테스트용)](https://github.com/TAKE-US/TAKEUS-BACK/wiki/%ED%9A%8C%EC%9B%90%EB%93%A4-%EC%A0%95%EB%B3%B4-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0-(%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%9A%A9))
-    * [Access Token 발급받기](https://github.com/TAKE-US/TAKEUS-BACK/wiki/Access-Token-%EB%B0%9C%EA%B8%89%EB%B0%9B%EA%B8%B0)
-* **POST**
-    
-    * [로그인하기](https://github.com/TAKE-US/TAKEUS-BACK/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8%ED%95%98%EA%B8%B0)
-    * [네이버로그인하기](https://github.com/TAKE-US/TAKEUS-BACK/wiki/%EB%84%A4%EC%9D%B4%EB%B2%84-%EB%A1%9C%EA%B7%B8%EC%9D%B8%ED%95%98%EA%B8%B0)
-
-* * *
-
-### Utils
-
-[](#utils)
+[](#admin)
 
 * **GET**
     
-    * [공항정보 가져오기](https://github.com/TAKE-US/TAKEUS-BACK/wiki/%EA%B3%B5%ED%95%AD%EC%A0%95%EB%B3%B4-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)
+    * [카테고리 다건 조회]()
+    * [부품 다건 조회]()
+
 * **POST**
     
-    * [이메일 보내기](https://github.com/TAKE-US/TAKEUS-BACK/wiki/%EC%9D%B4%EB%A9%94%EC%9D%BC-%EB%B3%B4%EB%82%B4%EA%B8%B0)
+    * [카테고리 생성]()
+    * [부품 전송]()
+
+
+* **PUT**
+    
+    * [카테고리 수정]()
+    * [부품 수정]()
+    
+
+* **DELETE**
+
+    * [카테고리 삭제]()
+    * [부품 삭제]()
+
