@@ -5,6 +5,10 @@
 
 [API명세서 예시](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C-%EC%98%88%EC%8B%9C)
 
+### All
+[](#all)
+* [로그인](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
+
 ### Customers
 
 [](#customers)
@@ -15,7 +19,7 @@
 * **POST**
     
     * [구매자 회원가입](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EA%B5%AC%EB%A7%A4%EC%9E%90-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
-    * 구매자 로그인
+    
 * **PUT**
     
     * 구매자 정보 수정
