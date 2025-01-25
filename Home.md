@@ -1,109 +1,80 @@
+API 명세서 예시
+
+PATH
+----
+
+[](#path)
+
+`POST : /api/sellers`
 
 
-📌 Base URI : [com](https://)
-----------------------------------------------------------
+Request Header
+--------------
 
-[API명세서 예시](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C-%EC%98%88%EC%8B%9C)
+[](#request-header)
 
-[](#-base-uri--httpstakeusshop)
-
-### Customers
-
-[](#customers)
-
-* **GET**
+    Content-Type: application/json
     
-    * [구매자 정보]()
-
-* **POST**
-    
-    * [구매자 회원가입](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EA%B5%AC%EB%A7%A4%EC%9E%90-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
-    * [구매자 로그인]()
-
-* **PUT**
-    
-    * [구매자 정보 수정]()
-  
     
 
-* * *
+Request Params
+--------------
+
+[](#request-params)
+
+| params | Example | Description | Default |
+| --- | --- | --- | --- |
+| None | None | None | None |
+
+Request Body
+------------
+
+[](#request-body)
+
+| Key | Example | Description | Default |
+| --- | --- | --- | --- |
+|**companyName** : String(Required)| `컴퓨존` | 판매자 업체이름 | None |
+|**id** : String(Required)| `asd123` | 판매자 아이디 | None |
+|**password** : String(Required)| `1234` | 판매자 비밀번호 | None |
+|**confirmPassword** : String(Required)| `1234` | 비밀번호 일치 확인 | None |
+|**email** : String(Required)| `asd123@naver.com` | 판매자 이메일 | None |
+|**verificationQuestion** : String(Required)| `당신의 첫 번째 애완동물 이름은 무엇인가요?` | 구매자 본인확인질문 | None |
+|**verificationAnswer** : String(Required)| `뽀삐` | 구매자 본인확인 질문 답변 | None |
 
 
-### Sellers
+Response
+--------
 
-[](#sellers)
-
-* **GET**
-    
-    * [판매자 정보]()
-
-* **POST**
-    
-    * [판매자 회원가입]()
-    * [판매자 로그인]()
-
-* **PUT**
-    
-    * [판매자 정보 수정]()
-
-* * *
+[](#response)
 
 
-### Estimation
+> Success : 201
 
-[](#estimation)
+```json
+{
+    "message": "회원가입이 성공적으로 완료되었습니다.",
+}
+```
 
-* **GET**
-    
-    * [견적 다건 조회]()
-    * [견적 1건 조회]()
-    * [견적 댓글 조회]()
+> 잘못된 요청인 경우 : 400
 
-* **POST**
-    
-    * [견적 생성]()
-    * [견적 요청 전송]()
-    * [견적 댓글 작성]()
+```json
+{
+    "error": "입력한 내용을 다시 확인해주세요"
+}
+```
 
+> 사용자 ID 또는 이메일이 중복되었습니다. : 409
+```json
+{
+    "error": "사용자 ID 또는 이메일이 이미 존재합니다."
+}
+```
 
-* **PUT**
-    
-    * [견적 수정]()
-    * [견적 댓글 수정]()
-    
+> Server Error : 500
 
-* **DELETE**
-
-    * [견적 삭제]()
-    * [견적 댓글 삭제]()
-
-
-* * *
-
-
-### Admin
-
-[](#admin)
-
-* **GET**
-    
-    * [카테고리 다건 조회]()
-    * [부품 다건 조회]()
-
-* **POST**
-    
-    * [카테고리 생성]()
-    * [부품 전송]()
-
-
-* **PUT**
-    
-    * [카테고리 수정]()
-    * [부품 수정]()
-    
-
-* **DELETE**
-
-    * [카테고리 삭제]()
-    * [부품 삭제]()
-
+```json
+{
+    "error" : "Internal Server Error"
+}
+```
