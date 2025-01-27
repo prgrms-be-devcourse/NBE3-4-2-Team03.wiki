@@ -111,7 +111,7 @@
     * 견적요청삭제
 
 
-###사업자상태조회
+### 사업자상태조회
 
 * **POST**
     * [사업자 상태 조회](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EC%82%AC%EC%97%85%EC%9E%90%EB%93%B1%EB%A1%9D-%EC%83%81%ED%83%9C%EC%A1%B0%ED%9A%8C)
