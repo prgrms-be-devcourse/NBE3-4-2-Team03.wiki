@@ -11,18 +11,18 @@
 - [정보 수정](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%ED%8C%90%EB%A7%A4%EC%9E%90-%EC%A0%95%EB%B3%B4%EC%88%98%EC%A0%95)
 
 ## Estimates
-- [생성]()
-- [다건 조회]()
-- [단건 조회]()
-- [견적 요청 전송]()
-- [수정]()
-- [삭제]()
+- 생성
+- 다건 조회
+- 단건 조회
+- 견적 요청 전송
+- 수정
+- 삭제
 
 ### EstimatesRequests
-- [생성]()
-- [조회]()
-- [수정]()
-- [삭제]()
+- 생성
+- 조회
+- 수정
+- 삭제
 
 ### Comments
 - [작성](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EA%B2%AC%EC%A0%81-%EB%8C%93%EA%B8%80-%EC%9E%91%EC%84%B1)
@@ -43,7 +43,7 @@
 - [삭제](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EB%B6%80%ED%92%88-%EC%82%AD%EC%A0%9C)
 
 ## Deliveries
-- [배송 정보 생성]()
-- [배송 정보 입력]()
-- [배송 정보 변경]()
-- [배송 상태 변경]()
+- 배송 정보 생성
+- 배송 정보 입력
+- 배송 정보 변경
+- 배송 상태 변경
