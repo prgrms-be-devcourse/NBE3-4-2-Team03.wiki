@@ -75,7 +75,7 @@
     
     * [카테고리 다건 조회](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EB%8B%A4%EA%B1%B4-%EC%A1%B0%ED%9A%8C)
     * [부품 다건 조회](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EB%B6%80%ED%92%88-%EB%8B%A4%EA%B1%B4-%EC%A1%B0%ED%9A%8C)
-      [카테고리별 부품 조회](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC%EB%B3%84-%EB%B6%80%ED%92%88-%EC%A1%B0%ED%9A%8C)
+    * [카테고리별 부품 조회](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC%EB%B3%84-%EB%B6%80%ED%92%88-%EC%A1%B0%ED%9A%8C)
 * **POST**
     
     * [카테고리 생성](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EC%83%9D%EC%84%B1)
