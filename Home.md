@@ -87,7 +87,7 @@
 * **DELETE**
     
     * 카테고리 삭제
-    * [부품 삭제](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EC%82%AD%EC%A0%9C)
+    * [부품 삭제](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EB%B6%80%ED%92%88-%EC%82%AD%EC%A0%9C)
 
 * * *
 
