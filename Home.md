@@ -82,7 +82,7 @@
     * [부품 생성](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EB%B6%80%ED%92%88-%EC%83%9D%EC%84%B1)
 * **PUT**
     
-    * 카테고리 수정
+    * [카테고리 수정](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EC%88%98%EC%A0%95)
     * [부품 수정](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EB%B6%80%ED%92%88-%EC%88%98%EC%A0%95)
 * **DELETE**
     
