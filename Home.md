@@ -60,7 +60,7 @@
 * **PUT**
     
     * 견적 수정
-    * 견적 댓글 수정
+    * [견적 댓글 수정](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EA%B2%AC%EC%A0%81-%EB%8C%93%EA%B8%80-%EC%88%98%EC%A0%95)
 * **DELETE**
     
     * 견적 삭제
