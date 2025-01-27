@@ -91,22 +91,22 @@
 
 * * *
 
-###EstimateRequests
+### EstimateRequests
 
 [](#estimateRequests)
 
 * **GET**
     
-    * 1
+    * 견적요청조회
+
 * **POST**
     
-    * 카테고리 생성
-    * 부품 전송
+    * 견적요청생성
+    
 * **PUT**
     
-    * 카테고리 수정
-    * 부품 수정
+    * 견적요청수정
+    
 * **DELETE**
     
-    * 카테고리 삭제
-    * 부품 삭제
+    * 견적요청삭제
