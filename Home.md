@@ -83,7 +83,7 @@
 * **PUT**
     
     * 카테고리 수정
-    * 부품 수정
+    * [부품 수정](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EB%B6%80%ED%92%88-%EC%88%98%EC%A0%95)
 * **DELETE**
     
     * 카테고리 삭제
