@@ -48,21 +48,21 @@
 
 * **GET**
     
-    * 견적 다건 조회
-    * 견적 1건 조회
+    * 견적 다건 조회(https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EA%B2%AC%EC%A0%81-%EB%8B%A4%EA%B1%B4-%EC%A1%B0%ED%9A%8C)
+    * 견적 1건 조회(https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EA%B2%AC%EC%A0%81-%EB%8B%A8%EA%B1%B4%EC%A1%B0%ED%9A%8C)
     * [견적 댓글 조회](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EA%B2%AC%EC%A0%81-%EB%8C%93%EA%B8%80-%EC%A1%B0%ED%9A%8C)
 * **POST**
     
-    * 견적 생성
-    * 견적 요청 전송
+    * 견적 생성(https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EA%B2%AC%EC%A0%81-%EC%83%9D%EC%84%B1)
+    * 견적 요청 전송()
     * [견적 댓글 작성](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EA%B2%AC%EC%A0%81-%EB%8C%93%EA%B8%80-%EC%9E%91%EC%84%B1)
 * **PUT**
     
-    * 견적 수정
+    * 견적 수정(https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EA%B2%AC%EC%A0%81-%EC%88%98%EC%A0%95)
     * [견적 댓글 수정](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EA%B2%AC%EC%A0%81-%EB%8C%93%EA%B8%80-%EC%88%98%EC%A0%95)
 * **DELETE**
     
-    * 견적 삭제
+    * 견적 삭제(https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EA%B2%AC%EC%A0%81-%EC%82%AD%EC%A0%9C)
     * [견적 댓글 삭제](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EA%B2%AC%EC%A0%81-%EB%8C%93%EA%B8%80-%EC%82%AD%EC%A0%9C)
 
 * * *
