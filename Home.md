@@ -54,7 +54,6 @@
 * **POST**
     
     * [견적 생성](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EA%B2%AC%EC%A0%81-%EC%83%9D%EC%84%B1)
-    * 견적 요청 전송()
     * [견적 댓글 작성](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EA%B2%AC%EC%A0%81-%EB%8C%93%EA%B8%80-%EC%9E%91%EC%84%B1)
 * **PUT**
     
