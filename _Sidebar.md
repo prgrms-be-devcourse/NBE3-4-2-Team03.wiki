@@ -40,9 +40,3 @@
 - [다건 조회](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EB%B6%80%ED%92%88-%EB%8B%A4%EA%B1%B4-%EC%A1%B0%ED%9A%8C)
 - [수정](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EB%B6%80%ED%92%88-%EC%88%98%EC%A0%95)
 - [삭제](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EB%B6%80%ED%92%88-%EC%82%AD%EC%A0%9C)
-
-## Deliveries
-- 배송 정보 생성
-- 배송 정보 입력
-- 배송 정보 변경
-- 배송 상태 변경
