@@ -49,7 +49,7 @@
 
 * * *
 
-### 견적 요청
+### 견적 요청 (구매자)
 
 * [조회](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EA%B2%AC%EC%A0%81-%EC%9A%94%EC%B2%AD-%EC%A1%B0%ED%9A%8C)
 * [생성](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EA%B2%AC%EC%A0%81-%EC%9A%94%EC%B2%AD-%EC%83%9D%EC%84%B1)
@@ -58,7 +58,7 @@
 
 * * *
 
-### 견적서 작성
+### 견적 (판매자)
 
 * [목록 조회](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EA%B2%AC%EC%A0%81-%EB%8B%A4%EA%B1%B4-%EC%A1%B0%ED%9A%8C)
 * [상세 조회](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EA%B2%AC%EC%A0%81-%EB%8B%A8%EA%B1%B4%EC%A1%B0%ED%9A%8C)
