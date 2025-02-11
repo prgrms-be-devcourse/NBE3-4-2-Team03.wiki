@@ -18,31 +18,19 @@
 
 * * *
 
-### Customers
+### 구매자
 
 [](#customers)
 
-* **GET**
-    
-    * [구매자 정보](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EA%B5%AC%EB%A7%A4%EC%9E%90-%EC%A0%95%EB%B3%B4)
-    
-* **PUT**
-    
-    * [구매자 정보 수정](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EA%B5%AC%EB%A7%A4%EC%9E%90-%EC%A0%95%EB%B3%B4-%EC%88%98%EC%A0%95)
+* [구매자 정보](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EA%B5%AC%EB%A7%A4%EC%9E%90-%EC%A0%95%EB%B3%B4)
 
 * * *
 
-### Sellers
+### 판매자
 
 [](#sellers)
 
-* **GET**
-    
-    * [판매자 정보](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%ED%8C%90%EB%A7%A4%EC%9E%90-%EC%A0%95%EB%B3%B4)
-
-* **PUT**
-    
-    * [판매자 정보 수정](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%ED%8C%90%EB%A7%A4%EC%9E%90-%EC%A0%95%EB%B3%B4%EC%88%98%EC%A0%95)
+* [판매자 정보](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%ED%8C%90%EB%A7%A4%EC%9E%90-%EC%A0%95%EB%B3%B4)
 
 * * *
 
