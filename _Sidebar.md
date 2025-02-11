@@ -50,8 +50,8 @@
 ### 견적 댓글
 * [조회](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EA%B2%AC%EC%A0%81-%EB%8C%93%EA%B8%80-%EC%A1%B0%ED%9A%8C)
 * [작성](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EA%B2%AC%EC%A0%81-%EB%8C%93%EA%B8%80-%EC%9E%91%EC%84%B1)
-* [수정](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EA%B2%AC%EC%A0%81-%EB%8C%93%EA%B8%80-%EC%88%98%EC%A0%95)
-* [삭제](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EA%B2%AC%EC%A0%81-%EB%8C%93%EA%B8%80-%EC%82%AD%EC%A0%9C)
+<!-- [수정](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EA%B2%AC%EC%A0%81-%EB%8C%93%EA%B8%80-%EC%88%98%EC%A0%95) -->
+<!-- [삭제](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EA%B2%AC%EC%A0%81-%EB%8C%93%EA%B8%80-%EC%82%AD%EC%A0%9C) -->
 
 ### 이미지
 * [이미지 가져오기](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EC%9D%B4%EB%AF%B8%EC%A7%80-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)
