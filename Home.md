@@ -76,6 +76,11 @@
 
 * * *
 
+### 이미지
+* [이미지 가져오기](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EC%9D%B4%EB%AF%B8%EC%A7%80-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)
+
+* * *
+
 ### 사업자 상태 조회
 
 * [사업자 상태 조회](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EC%82%AC%EC%97%85%EC%9E%90%EB%93%B1%EB%A1%9D-%EC%83%81%ED%83%9C%EC%A1%B0%ED%9A%8C)
