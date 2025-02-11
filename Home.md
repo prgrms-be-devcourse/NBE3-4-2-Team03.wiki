@@ -3,7 +3,7 @@
 
 [](#-base-uri--com)
 
-[API명세서 예시](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C-%EC%98%88%EC%8B%9C)
+<!-- [API명세서 예시](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C-%EC%98%88%EC%8B%9C) -->
 
 ### 인증
 
