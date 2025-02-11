@@ -9,19 +9,13 @@
 * [사용자 타입 확인](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%ED%83%80%EC%9E%85-%ED%99%95%EC%9D%B8)
 * [로그아웃](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EB%A1%9C%EA%B7%B8%EC%95%84%EC%9B%83)
 
-* * *
-
 ### 구매자
 
 * [구매자 정보](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EA%B5%AC%EB%A7%A4%EC%9E%90-%EC%A0%95%EB%B3%B4)
 
-* * *
-
 ### 판매자
 
 * [판매자 정보](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%ED%8C%90%EB%A7%A4%EC%9E%90-%EC%A0%95%EB%B3%B4)
-
-* * *
 
 ### 부품 카테고리
 
@@ -29,8 +23,6 @@
 * [생성](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EC%83%9D%EC%84%B1)
 * [수정](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EC%88%98%EC%A0%95)
 * [삭제](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EC%82%AD%EC%A0%9C)
-
-* * *
 
 ### 부품
 
@@ -40,16 +32,12 @@
 * [수정](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EB%B6%80%ED%92%88-%EC%88%98%EC%A0%95)
 * [삭제](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EB%B6%80%ED%92%88-%EC%82%AD%EC%A0%9C)
 
-* * *
-
 ### 견적 신청
 
 * [조회](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EA%B2%AC%EC%A0%81-%EC%9A%94%EC%B2%AD-%EC%A1%B0%ED%9A%8C)
 * [생성](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EA%B2%AC%EC%A0%81-%EC%9A%94%EC%B2%AD-%EC%83%9D%EC%84%B1)
 * [수정](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EA%B2%AC%EC%A0%81-%EC%9A%94%EC%B2%AD-%EC%88%98%EC%A0%95)
 * [삭제](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EA%B2%AC%EC%A0%81-%EC%9A%94%EC%B2%AD-%EC%82%AD%EC%A0%9C)
-
-* * *
 
 ### 견적서 작성
 
@@ -59,15 +47,11 @@
 * [수정](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EA%B2%AC%EC%A0%81-%EC%88%98%EC%A0%95)
 * [삭제](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EA%B2%AC%EC%A0%81-%EC%82%AD%EC%A0%9C)
 
-* * *
-
 ### 견적 댓글
 * [조회](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EA%B2%AC%EC%A0%81-%EB%8C%93%EA%B8%80-%EC%A1%B0%ED%9A%8C)
 * [작성](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EA%B2%AC%EC%A0%81-%EB%8C%93%EA%B8%80-%EC%9E%91%EC%84%B1)
 * [수정](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EA%B2%AC%EC%A0%81-%EB%8C%93%EA%B8%80-%EC%88%98%EC%A0%95)
 * [삭제](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EA%B2%AC%EC%A0%81-%EB%8C%93%EA%B8%80-%EC%82%AD%EC%A0%9C)
-
-* * *
 
 ### 사업자 상태 조회
 
