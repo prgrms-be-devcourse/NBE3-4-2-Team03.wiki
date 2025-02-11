@@ -1,13 +1,22 @@
-📌 Base URI : [com](https://)
+📌 Base URI : http://localhost:8080
 -----------------------------
 
 [](#-base-uri--com)
 
 [API명세서 예시](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C-%EC%98%88%EC%8B%9C)
 
-### All
+### 인증
 [](#all)
-* [로그인](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
+* 구매자
+  * [회원가입](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EA%B5%AC%EB%A7%A4%EC%9E%90-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
+  * [로그인](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EA%B5%AC%EB%A7%A4%EC%9E%90-%EB%A1%9C%EA%B7%B8%EC%9D%B8)
+* 판매자
+  * [회원가입](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%ED%8C%90%EB%A7%A4%EC%9E%90-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
+  * [로그인](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%ED%8C%90%EB%A7%A4%EC%9E%90-%EB%A1%9C%EA%B7%B8%EC%9D%B8)
+* [사용자 타입 확인](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%ED%83%80%EC%9E%85-%ED%99%95%EC%9D%B8)
+* [로그아웃](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EB%A1%9C%EA%B7%B8%EC%95%84%EC%9B%83)
+
+* * *
 
 ### Customers
 
@@ -16,9 +25,6 @@
 * **GET**
     
     * [구매자 정보](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EA%B5%AC%EB%A7%A4%EC%9E%90-%EC%A0%95%EB%B3%B4)
-* **POST**
-    
-    * [구매자 회원가입](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%EA%B5%AC%EB%A7%A4%EC%9E%90-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
     
 * **PUT**
     
@@ -33,9 +39,7 @@
 * **GET**
     
     * [판매자 정보](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%ED%8C%90%EB%A7%A4%EC%9E%90-%EC%A0%95%EB%B3%B4)
-* **POST**
-    
-    * [판매자 회원가입](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%ED%8C%90%EB%A7%A4%EC%9E%90-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
+
 * **PUT**
     
     * [판매자 정보 수정](https://github.com/prgrms-be-devcourse/NBE3-4-2-Team03/wiki/%ED%8C%90%EB%A7%A4%EC%9E%90-%EC%A0%95%EB%B3%B4%EC%88%98%EC%A0%95)
